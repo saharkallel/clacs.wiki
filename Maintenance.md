@@ -35,17 +35,17 @@ These details are clearly simplified :
 
  * AccessorModel class is composed of a set of accessors for the instancied model specified by CCLACS metamodel.
 
- *SerializerXMI class allows to serialize the instancied model in XMI to perform verifications, tests etc.
+ * SerializerXMI class allows to serialize the instancied model in XMI to perform verifications, tests etc.
 
- *ConstraintInterpretor class manages the interpretation of OCL contraints.
+ * ConstraintInterpretor class manages the interpretation of OCL contraints.
 
  * FenetreGUI is the class that is responsible to manage the graphic interface, SoftConstraint class contains the main function. 
 Finally, CLACS and GCLACS repertories are respectively the main of CLACS langage and graphic environnement GCLACS. 
 
-**Source files generated with metamodels**
+** Source files generated with metamodels **
 CLACS contains the ecore metamodel allowing to model CLACS language specifications. 
 
-**GMF models**
+** GMF models **
 
 GCLACS contains the ecore metamodel manageant the graphic aspects that are relatives on GCLACS environnement. It is completed by a set of interconnected gmf models(gmfgraph, gmfgen, gmfmap et gmftool). The dashboard presented below depicts the relations between models in order to constitute GCLACS environment.
 
@@ -67,7 +67,6 @@ gmfgen model centralizes the modifications of all models. It must to update it o
 /!\ During code generation, the existed code is crashed even if the manual modifications are made. To remedy this, precede simply the function to not regenerate with the keyword NOT behind the generated mention.
 
 Exemple :
-{{{
 
 	/**
 	 * @generated NOT
@@ -77,4 +76,3 @@ Exemple :
 				.DPtoLP(40), getMapMode().DPtoLP(40));
 		return result;
 	}
-}}}
