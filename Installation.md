@@ -34,14 +34,14 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
  * Install in Eclipse the plugins presented below in the following order:
 (copy the .jar in plugin folder of Eclipse)
  
- ## EMF 
- ## Query 
- ## Transaction 
- ## Validation 
- ## OCL 
- ## UML 2.0 
- ## GEF 
- ## Orbit(map) 
+ ** EMF **
+ ** Query **
+ ** Transaction **
+ ** Validation **
+ ** OCL **
+ ** UML 2.0 **
+ ** GEF **
+ ** Orbit(map) **
 
 ##Squeak and Softconstraint Installation
 
