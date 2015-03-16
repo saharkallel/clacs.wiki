@@ -18,12 +18,12 @@ To become familiar with the basics of the project:
 
 Omong the source repertory CLACS.edit, CLACS.editor, CLACS.tests, GCLACS.edit, GCLACS.editor, GCLACS.tests are generated from emf and gmf models. It does not seem that it is necessary to modify them. 
 
-** Generated source files (it is possible to be modified) **
+**Generated source files (it is possible to be modified)**
 
 The repertory GCLACS.diagram is also generated, but it can be sometimes manually modified (to customize the environment with new classes).
 The repertory CLACStoSCL_Plugin centralizes the interactions with the graphic design (1 Class by item of the plugin menu  and a package for generating the SCL code).
 
-** Source files: OCL constraints management **
+**Source files: OCL constraints management**
 
 The repertory CLACS_OCLConst corresponds to an analyzer of OCL contraintes.
 Think to generate a new executable jar in order to take it into account for GCLACS.
