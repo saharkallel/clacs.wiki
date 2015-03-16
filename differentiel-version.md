@@ -79,7 +79,7 @@ The hierarchy of elements has been completely redesigned. It has therefore been 
 
 ###gmftool modifications 
 
-This model depicts the palette used to model the elements ( Component, Ports, Services ...) in GCLACS environnemet. 
+This model depicts the palette used to model the elements ( Component, Ports, Services..) in GCLACS environnemet. 
 
 So, ComponentDescriptor tool is removed and Body and Arg tools are appeared. 
 
