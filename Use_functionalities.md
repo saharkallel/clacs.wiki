@@ -79,9 +79,10 @@ Example of a generated CLACS document:
 	</cl:Binding>
 </cl:Component_Instance>
 
+
 ###CLACS Architecture validation
 
-will verify that the rules are respected. 
+Will verify that the rules are respected. 
 
 Example : all elements must be nominated
 
@@ -125,7 +126,6 @@ init
 	(instCst port: #PPCst) bindTo: (instCst2 port: #RPCst2).
 	(instCst2 port: #PPCst2) bindTo: (instComp port: #RPComp).
 	(instComp port: #PPComp) bindTo: PPGComp.
-'.
 
 ###Load in Squeak
 
