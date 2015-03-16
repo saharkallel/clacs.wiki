@@ -14,7 +14,7 @@ To become familiar with the basics of the project:
 
 ###Details of source files
 
-**Generated source files (unnecessary to modify) **
+ **Generated source files (unnecessary to modify)** 
 
 Omong the source repertory CLACS.edit, CLACS.editor, CLACS.tests, GCLACS.edit, GCLACS.editor, GCLACS.tests are generated from emf and gmf models. It does not seem that it is necessary to modify them. 
 
@@ -44,6 +44,7 @@ These details are clearly simplified :
 Finally, CLACS and GCLACS repertories are respectively the main of CLACS langage and graphic environnement GCLACS. 
 
 ** Source files generated with metamodels **
+
 CLACS contains the ecore metamodel allowing to model CLACS language specifications. 
 
 ** GMF models **
