@@ -1,13 +1,8 @@
-#_Some futur work_
+###Some futur work
 
-Summary :
+##Futur work
 
-<wiki:toc max_depth="4" />
-
-
-=Futur work=
-
-==Graphic futur work ==
+###Graphic futur work
 
  * Improve elements placement( Ports ...) with the style of [http://forge.ow2.org/project/download.php?group_id=22&file_id=3532 FractalGUI]
 
@@ -17,7 +12,7 @@ Summary :
 
  * Dispose of modeled components palette and be able to deplace them in design environnement.
 
-==Technical futur work == 
+###Technical futur work 
 
  * Add Item to plugin menu offering the user the choice to generate the SCL code of an instance or a component descriptor.
 
