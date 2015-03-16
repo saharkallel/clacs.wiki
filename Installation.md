@@ -1,10 +1,7 @@
-_Overivew of CLACS Eclipse plugin download and installation_
+###Overivew of CLACS Eclipse plugin download and installation
 
-Summary :
 
-<wiki:toc max_depth="4" />
-
-= Downloads =
+##Downloads
 
  * Plugins sources codes (SVN repository)
 
@@ -12,13 +9,13 @@ Summary :
 
  * Squeak and SoftConstraint plugin
 
-= Installation =
+##Installation
 
-_To test and to complete_
+To test and to complete
 
-==Eclipse and plugins Installation ==
+###Eclipse and plugins Installation
 
-===With Galileo Eclipse Modeling Tools===
+**With Galileo Eclipse Modeling Tools**
 
 Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugins installation (exceptionally Orbit and Squeak) and dependency problems. 
 
@@ -30,25 +27,25 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
 
  * [http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/galileo/R/eclipse-modeling-galileo-incubation-macosx-carbon.tar.gz Galileo Eclipse Modeling Tools Version Mac Carbon] 
 
-===Without Galileo Eclipse Modeling Tools===
+**Without Galileo Eclipse Modeling Tools**
 
  * Download and extract the dependencies [http://clacs.googlecode.com/files/D%C3%A9pendances1.tar.gz  Part 1] [http://clacs.googlecode.com/files/D%C3%A9pendances2.tar.gz  Part 2]
 
  * Install in Eclipse the plugins presented below in the following order:
 (copy the .jar in plugin folder of Eclipse)
  
- # EMF 
- # Query 
- # Transaction 
- # Validation 
- # OCL 
- # UML 2.0 
- # GEF 
- # Orbit(map) 
+ ## EMF 
+ ## Query 
+ ## Transaction 
+ ## Validation 
+ ## OCL 
+ ## UML 2.0 
+ ## GEF 
+ ## Orbit(map) 
 
-==Squeak and Softconstraint Installation==
+##Squeak and Softconstraint Installation
 
-===Squeak===
+###Squeak
 
  * Download and extract Squeak archive
 [http://clacs.googlecode.com/files/Squeak.zip Archive Squeak]
@@ -56,27 +53,27 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
  * For windows, put Squeak folder in the same folder as Eclipse launcher. 
  * For Linux and Mac, Versions to install are presented in the Squeak folder. 
 
-===Softconstraint : Constraints plugin===
+###Softconstraint : Constraints plugin
 
  * Download SoftConstraint plugin [http://clacs.googlecode.com/files/SoftConstraint.jar Plugin SoftConstraint]
 
  * Copy SoftConstraint.jar in project repertory (Bu default with Galileo : same level as eclipse launcher).
 
-==Project Installation==
+##Project Installation
 
-===Recovery of the SVN repository password===
+###Recovery of the SVN repository password
 
  * Authenticate with the credentials of your account on http://code.google.com/p/clacs/.
 
  * Go to Sources tab and click on "googlecode.com password"  and save the generated password.
 
-===Subclipse Tigris Installation===
+###Subclipse Tigris Installation
 
  * Add the following url in the eclipse update tool (help, install new software) : `http://subclipse.tigris.org/update_1.6.x`
 
  * Select subclipse and its dependencies and launch the installation
 
-===Recovery of the project from SVN repository===
+###Recovery of the project from SVN repository
 
  * It is possible to create a new SVN Checkout. (New-> SVN ->Checkout Projets from SVN)
 
@@ -88,21 +85,21 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
 
  * All the project directory is added to the Workspace.
 
-===Resolving missing dependencies===
+###Resolving missing dependencies
 
 Add the following dependencies (the project : right click -> Properties ->Java build path -> Libraries) 
 
-_nb : If the librairies are present and not found, delet it_
+**NB** : If the librairies are present and not found, delet it
 
-==== CLACS Project====
+ **CLACS Project**
 
  * org.eclipse.emf.ocl_1.1.1.v200709121956 (répertoire mdt-ocl-SDK-1.1.2/eclipse/plugins des dépendances)
 
-====CLACStoSCL_Plugin Project====
+**CLACStoSCL_Plugin Project**
 
  * org.eclipse.emf.ecore_2.3.2.v200802051830(répertoire emf-sdo-xsd-SDK-2.3.2/eclipse/plugins des dépendances)
 
-====CLACS_OCLConst Project====
+**CLACS_OCLConst Project**
 
  * org.eclipse.emf.common_2.3.2.v200802051830(répertoire emf-sdo-xsd-SDK-2.3.2/eclipse/plugins des dépendances)
 
@@ -128,7 +125,7 @@ _nb : If the librairies are present and not found, delet it_
 
  * org.eclipse.ui.workbench_3.5.0.I20090603-2000(répertoire plugins d'eclipse)
 
-===Project launching===
+###Project launching
 The project should not have errors (if that is the case, add missing dependencies in the same way, they will be reported by the tab "problems" Eclipse.
 
 To compile it, just run CLACS as an "Eclipse Application" (right click on the clacs project, Run as -> Eclipse Application, or shortcut Shift + Alt + X sunken, and E). The version of Eclipse have a plugin CLACS 1.1.
