@@ -1,14 +1,9 @@
-_Explicit the differences between the version 1.0 and the version 1.1_
+# Explicit the differences between the version 1.0 and the version 1.1
 
-Summary :
-
-<wiki:toc max_depth="4" />
+## Difference between the version 1.0 and the version 1.1
 
 
-= Difference between the version 1.0 and the version 1.1 =
-
-
-*List of main changes between the two versions : *
+List of main changes between the two versions : 
 
  * Additions of many tests / exception handling limits validation crashes of an architecture and increase the feedback.
 
@@ -24,19 +19,18 @@ Summary :
 
  * Integration and analyses of OCL constraints (with and without arguments)basing on the modeled component architecture 
 
-== Details ==
+## Details
 
-
-_We will develop the modifications made for the two metamodels in the project. They correspond to the core of the project. They will define the rules of CLACS language, graphics elements, its relationships etc.
+We will develop the modifications made for the two metamodels in the project. They correspond to the core of the project. They will define the rules of CLACS language, graphics elements, its relationships etc.
 We will discuss the additions to gmf models (gmfgraph, gmfmap, gmftool etc.) that define the graphical environment.
-Finally, we discuss the changes made to the source code._
+Finally, we discuss the changes made to the source code.
 
-===Comparison old / new CLACS metamodel===
+## Comparison old / new CLACS metamodel
 
 
-====CLACS old metamodel====
+###CLACS old metamodel
 [http://clacs.googlecode.com/files/CLACS2.png]
-====CLACS new metamodel====
+###CLACS new metamodel
 [http://clacs.googlecode.com/files/CLACS23-07-092.png]
 
 The component descriptor (ComponentDescriptor), which was the main element of the old metamodel has given place to the component instance (ComponentInstance). This allows to see a modeled component as an instance of a component (describing the descriptor of that component).
@@ -48,11 +42,11 @@ We can see that the concepts of AssemblyBinding and DelegationBinding have been 
 The old BindingKind gives a way to A_BindingKind et D_BindingKind. (these modifications will induce a modification in the system of interpretation of OCL constraints). They allow to perform associations of constraints. For example, if two components are interconnected by OR binding. they also connected to a business one. This later should satisfay one or other constraints.  
 
 
-===Comparison old/ new GCLACS metamodel===
+##Comparison old/ new GCLACS metamodel
  
-====GCLACS old metamodel====
+### GCLACS old metamodel
 [http://clacs.googlecode.com/files/GCLACS2.png]
-====GCLACS new metamodel====
+###GCLACS new metamodel
 [http://clacs.googlecode.com/files/GCLACS23-07-092.png]
 
 All the modifications made for CLACS metamodel has repercussions on this metamodel. 
@@ -65,7 +59,7 @@ The following items have been reworked :
  
  * The binding now have a name (to be identified in the OCL constraints). They have over a used service (usedServiceName) and the list of parameters (usedServiceArgs). 
  
-===gmfgraph modifications===
+###gmfgraph modifications
 
 As indicated in the new version of gmfgraph, the node of ComponentDescriptor and its representation was removed. 
 
@@ -77,13 +71,13 @@ A "Compartment" BodyArgsCompartments was added. it will be belong to Service ele
 
 [http://clacs.googlecode.com/files/gmfgraph23-07-09.png]
 
-===gmfmap modifications=== 
+###gmfmap modifications
 
 The hierarchy of elements has been completely redesigned. It has therefore been adapted to not contain the components descriptors, and expanded to handle new concepts like the body of a service or its arguments.
 
 [http://clacs.googlecode.com/files/gmfmap23-07-09.png]
 
-===gmftool modifications=== 
+###gmftool modifications 
 
 This model depicts the palette used to model the elements ( Component, Ports, Services ...) in GCLACS environnemet. 
 
@@ -91,7 +85,7 @@ So, ComponentDescriptor tool is removed and Body and Arg tools are appeared.
 
 [http://clacs.googlecode.com/files/gmftool23-07-09.png]
 
-===Code source modifications===
+###Code source modifications
 
  * Classes administ the management of items GCLACS plugin menu have been reworked to match the new models
  
