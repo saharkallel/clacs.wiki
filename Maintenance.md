@@ -43,11 +43,11 @@ These details are clearly simplified :
  * FenetreGUI is the class that is responsible to manage the graphic interface, SoftConstraint class contains the main function. 
 Finally, CLACS and GCLACS repertories are respectively the main of CLACS langage and graphic environnement GCLACS. 
 
-** Source files generated with metamodels **
+**Source files generated with metamodels**
 
 CLACS contains the ecore metamodel allowing to model CLACS language specifications. 
 
-** GMF models **
+**GMF models**
 
 GCLACS contains the ecore metamodel manageant the graphic aspects that are relatives on GCLACS environnement. It is completed by a set of interconnected gmf models(gmfgraph, gmfgen, gmfmap et gmftool). The dashboard presented below depicts the relations between models in order to constitute GCLACS environment.
 
