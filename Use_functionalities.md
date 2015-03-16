@@ -4,7 +4,7 @@
 
 Create a new project (New -> Project)
 
-![](/home/sahar/Downloads/newProject.png)
+![](\home\sahar\Downloads\newProject.png)
 
 [http://clacs.googlecode.com/files/newProject.png]
 
