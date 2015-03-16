@@ -1,12 +1,8 @@
-_Details the various "technical" components of the project in order to allow the future updates_
+#Details the various "technical" components of the project in order to allow the future updates
 
-Summary:
+##Maintenance
 
-<wiki:toc max_depth="4" />
-
-=Maintenance=
-
-==To Start==
+###To Start
 
 To become familiar with the basics of the project: 
 
@@ -16,17 +12,18 @@ To become familiar with the basics of the project:
 
  * [http://wiki.eclipse.org/GMF_Documentation_Index Notions plus avancees]
 
-==Details of source files==
+###Details of source files
 
+**Generated source files (unnecessary to modify) **
 
-===Generated source files (unnecessary to modify) ===
 Omong the source repertory CLACS.edit, CLACS.editor, CLACS.tests, GCLACS.edit, GCLACS.editor, GCLACS.tests are generated from emf and gmf models. It does not seem that it is necessary to modify them. 
 
-===Generated source files (it is possible to be modified) ===
+**Generated source files (it is possible to be modified) **
 The repertory GCLACS.diagram is also generated, but it can be sometimes manually modified (to customize the environment with new classes).
 The repertory CLACStoSCL_Plugin centralizes the interactions with the graphic design (1 Class by item of the plugin menu  and a package for generating the SCL code).
 
-===Source files: OCL constraints management ===
+**Source files: OCL constraints management **
+
 The repertory CLACS_OCLConst corresponds to an analyzer of OCL contraintes.
 Think to generate a new executable jar in order to take it into account for GCLACS.
 we present here the class diagram explaining the structure of the constraint plugin:
@@ -45,17 +42,17 @@ These details are clearly simplified :
  * FenetreGUI is the class that is responsible to manage the graphic interface, SoftConstraint class contains the main function. 
 Finally, CLACS and GCLACS repertories are respectively the main of CLACS langage and graphic environnement GCLACS. 
 
-===Source files generated with metamodels===
+**Source files generated with metamodels**
 CLACS contains the ecore metamodel allowing to model CLACS language specifications. 
 
-==GMF models==
+**GMF models**
 
 GCLACS contains the ecore metamodel manageant the graphic aspects that are relatives on GCLACS environnement. It is completed by a set of interconnected gmf models(gmfgraph, gmfgen, gmfmap et gmftool). The dashboard presented below depicts the relations between models in order to constitute GCLACS environment.
 
 [http://clacs.googlecode.com/files/dashboard.png]
 
 
-===Code generation based on models===
+**Code generation based on models**
 
 when we perform modifications on ecore metamodels, we must reload genmodel model. (Right click on genmodel -> reload)
 
