@@ -4,8 +4,6 @@
 
 Create a new project (New -> Project)
 
-![](\home\sahar\Downloads\newProject.png)
-
 [http://clacs.googlecode.com/files/newProject.png]
 
 Once the projecyt is created, it is possible to add gclacs_diagram document.(Right click on the new project ->New->Other...) This new document is automatically open with GCLACS environnement. A document which his type is gclacs is generated at the same time.
