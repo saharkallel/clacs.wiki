@@ -41,43 +41,43 @@ A CLACS document will be generated basing on the modeled architecture.
 
 Example of a generated CLACS document:
 
-<?xml version="1.0" encoding="UTF-8"?>
-<cl:Component_Instance xmlns:cl="Metamodele/clacsCL" kind="business" name="instGlobalComp">
-<cl:DefinedByDescriptor>GlobalComp</cl:DefinedByDescriptor>
-	<cl:Component_Instance name="instCst">
-		<cl:DefinedByDescriptor>Cst</cl:DefinedByDescriptor>
-	</cl:Component_Instance>
-	<cl:Component_Instance name="instCst2">
-		<cl:DefinedByDescriptor>Cst2</cl:DefinedByDescriptor>
-	</cl:Component_Instance>
-	<cl:Component_Instance name="instComp">
-		<cl:DefinedByDescriptor>Comp</cl:DefinedByDescriptor>
-	</cl:Component_Instance>
-	<cl:Port name="PPGComp">
-		<cl:Direction>provided</cl:Direction>
-		<cl:Visibility>internal</cl:Visibility>
-		<cl:DefinedByInterface></cl:DefinedByInterface>
-	</cl:Port>
-	<cl:Port name="RPGComp">
-		<cl:Direction>required</cl:Direction>
-		<cl:Visibility>internal</cl:Visibility>
-		<cl:DefinedByInterface></cl:DefinedByInterface>
-	</cl:Port>
-	<cl:Binding name="bindCstCst2" glue="false" kind="simple">
-		<cl:Source>instCst.PPCst</cl:Source>
-		<cl:Target>instCst2.RPCst2</cl:Target>
-		<cl:UsedService name="serviceCst">
-		</cl:UsedService>
-	</cl:Binding>
-	<cl:Binding name="bindCst2Comp" glue="false" kind="simple">
-		<cl:Source>instCst2.PPCst2</cl:Source>
-		<cl:Target>instComp.RPComp</cl:Target>
-	</cl:Binding>
-	<cl:Binding name="bindCompGComp" glue="false" kind="delegation">
-		<cl:Source>instComp.PPComp</cl:Source>
-		<cl:Target>PPGComp</cl:Target>
-	</cl:Binding>
-</cl:Component_Instance>
+`<?xml version="1.0" encoding="UTF-8"?>`
+`<cl:Component_Instance xmlns:cl="Metamodele/clacsCL" kind="business" name="instGlobalComp">`
+`<cl:DefinedByDescriptor>GlobalComp</cl:DefinedByDescriptor>`
+	`<cl:Component_Instance name="instCst">`
+		`<cl:DefinedByDescriptor>Cst</cl:DefinedByDescriptor>`
+	`</cl:Component_Instance>`
+	`<cl:Component_Instance name="instCst2">`
+		`<cl:DefinedByDescriptor>Cst2</cl:DefinedByDescriptor>`
+	`</cl:Component_Instance>`
+	`<cl:Component_Instance name="instComp">`
+		`<cl:DefinedByDescriptor>Comp</cl:DefinedByDescriptor>`
+	`</cl:Component_Instance>`
+	`<cl:Port name="PPGComp">`
+		`<cl:Direction>provided</cl:Direction>`
+		`<cl:Visibility>internal</cl:Visibility>`
+		`<cl:DefinedByInterface></cl:DefinedByInterface>`
+	`</cl:Port>`
+	`<cl:Port name="RPGComp">`
+		`<cl:Direction>required</cl:Direction>`
+		`<cl:Visibility>internal</cl:Visibility>`
+		`<cl:DefinedByInterface></cl:DefinedByInterface>`
+	`</cl:Port>`
+	`<cl:Binding name="bindCstCst2" glue="false" kind="simple">`
+		`<cl:Source>instCst.PPCst</cl:Source>`
+		`<cl:Target>instCst2.RPCst2</cl:Target>`
+		`<cl:UsedService name="serviceCst">`
+		`</cl:UsedService>`
+	`</cl:Binding>`
+	`<cl:Binding name="bindCst2Comp" glue="false" kind="simple">`
+		`<cl:Source>instCst2.PPCst2</cl:Source>`
+		`<cl:Target>instComp.RPComp</cl:Target>`
+	`</cl:Binding>`
+	`<cl:Binding name="bindCompGComp" glue="false" kind="delegation">`
+		`<cl:Source>instComp.PPComp</cl:Source>`
+		`<cl:Target>PPGComp</cl:Target>`
+	`</cl:Binding>`
+`</cl:Component_Instance>`
 
 
 ###CLACS Architecture validation
