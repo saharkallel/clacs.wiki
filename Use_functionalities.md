@@ -1,11 +1,6 @@
-_A quick summary of the steps to create a clacs project and an overview of its features_
+#A quick summary of the steps to create a clacs project and an overview of its features
 
-Summary :
-
-<wiki:toc max_depth="4" />
-
-
-=Create a project=
+##Create a project
 
 Create a new project (New -> Project)
 
@@ -16,7 +11,7 @@ Once the projecyt is created, it is possible to add gclacs_diagram document.(Rig
 [http://clacs.googlecode.com/files/newGCLACSDiagram2.png]
 
 
-=Overview=
+##Overview
 
 As in all modeling environments based on GMF, the GCLACS environment decomposes on :
 
@@ -28,7 +23,7 @@ As in all modeling environments based on GMF, the GCLACS environment decomposes 
  
  * (c) : the Properties tab describing the properties of the selected item in the main window
 
-=Features=
+##Features
 
 Once the desired archirecture is realized, it is it is sufficien to use the plugin features in CLACS menu:
 
@@ -40,13 +35,12 @@ The selected functionality will be applied on the current page of the graphical 
 The modeled architecture will successively undergoes various procedures: 
 
  
-==GCLACS Architecture towards CLACS Architecture==
+###GCLACS Architecture towards CLACS Architecture
 
 A CLACS document will be generated basing on the modeled architecture.
 
 Example of a generated CLACS document:
 
-{{{
 <?xml version="1.0" encoding="UTF-8"?>
 <cl:Component_Instance xmlns:cl="Metamodele/clacsCL" kind="business" name="instGlobalComp">
 <cl:DefinedByDescriptor>GlobalComp</cl:DefinedByDescriptor>
@@ -84,9 +78,8 @@ Example of a generated CLACS document:
 		<cl:Target>PPGComp</cl:Target>
 	</cl:Binding>
 </cl:Component_Instance>
-}}}
 
-==CLACS Architecture validation ==
+###CLACS Architecture validation
 
 will verify that the rules are respected. 
 
@@ -95,7 +88,7 @@ Example : all elements must be nominated
  
 [http://clacs.googlecode.com/files/erreurValidation.png]
 
-==Constraints verification ==
+###Constraints verification
 
 Will analyze the OCL constraints described in the architecture. A listing of the constraints and their possible parameters will be displayed to show the results. In case of constraint would be invalidated or syntactically incorrect, a message will inform the user, inviting him to correct errors. The user is notified when the number of parameters differs from the number of arguments.
 
@@ -111,13 +104,12 @@ Exemple of analysis of constraints with error in OCL syntax:
 
 [http://clacs.googlecode.com/files/cstErr.png]
 
-==CLACS Architecture towards SCL code==
+###CLACS Architecture towards SCL code
 
 Will generate the template of SCL code of components architecture described by the selected CLACS file.
 
 Example of a generated SCL document :
 
-{{{
 (SclBuilder new: #GlobalComp
 	category: 'GlobalComp_category')
 	requiredPorts:{};
@@ -134,9 +126,8 @@ init
 	(instCst2 port: #PPCst2) bindTo: (instComp port: #RPComp).
 	(instComp port: #PPComp) bindTo: PPGComp.
 '.
-}}}
 
-==Load in Squeak==
+###Load in Squeak
 
 will open the Squeak editor tacking as parameter the current SCL file.
 
