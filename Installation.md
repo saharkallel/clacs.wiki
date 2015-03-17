@@ -61,29 +61,15 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
 
 ##Project Installation
 
-###Recovery of the SVN repository password
-
- * Authenticate with the credentials of your account on http://code.google.com/p/clacs/.
-
- * Go to Sources tab and click on "googlecode.com password"  and save the generated password.
-
 ###Subclipse Tigris Installation
 
  * Add the following url in the eclipse update tool (help, install new software) : `http://subclipse.tigris.org/update_1.6.x`
 
  * Select subclipse and its dependencies and launch the installation
 
-###Recovery of the project from SVN repository
+###Recovery of the project from GITHUB
 
- * It is possible to create a new SVN Checkout. (New-> SVN ->Checkout Projets from SVN)
-
- * Check "Create a new repository location", and put l'url : `https://clacs.googlecode.com/svn/trunk/`
-
- * Authenticate with the login and e-mail on `http://code.google.com/p/clacs/` and with passsword that is previously recovered.
-
- * A window summarizes all project folders, select all the folders and complete.
-
- * All the project directory is added to the Workspace.
+ * With command line: git clone .....................
 
 ###Resolving missing dependencies
 
@@ -130,4 +116,4 @@ The project should not have errors (if that is the case, add missing dependencie
 
 To compile it, just run CLACS as an "Eclipse Application" (right click on the clacs project, Run as -> Eclipse Application, or shortcut Shift + Alt + X sunken, and E). The version of Eclipse have a plugin CLACS 1.1.
 
-Using the plugin clacs is explained in the [http://code.google.com/p/clacs/wiki/Utilisation_fonctionnalites Utilisation et Fonctionnalités]
+Using the plugin clacs is explained in the Use_fonctionalities page.
