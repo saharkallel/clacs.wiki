@@ -13,7 +13,7 @@ Once the projecyt is created, it is possible to add gclacs_diagram document.(Rig
 
 As in all modeling environments based on GMF, the GCLACS environment decomposes on :
 
-[http://clacs.googlecode.com/files/FenetrePrincipaleAnnotee.png]
+![](https://cloud.githubusercontent.com/assets/11457726/6674230/a4d680c0-cc18-11e4-952d-a480dd50ea66.png)
 
  * (a) : the main window where you will place the various graphic elements from the palette. 
 
