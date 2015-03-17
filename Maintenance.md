@@ -28,7 +28,8 @@ The repertory CLACStoSCL_Plugin centralizes the interactions with the graphic de
 The repertory CLACS_OCLConst corresponds to an analyzer of OCL contraintes.
 Think to generate a new executable jar in order to take it into account for GCLACS.
 we present here the class diagram explaining the structure of the constraint plugin:
-[http://clacs.googlecode.com/files/DiagrammeClasseConstraintPlugin.png]
+
+![](https://cloud.githubusercontent.com/assets/11457726/6688335/cf000c32-ccb2-11e4-9f84-6765c0bed0aa.png)
 
 These details are clearly simplified :
  
@@ -51,7 +52,7 @@ CLACS contains the ecore metamodel allowing to model CLACS language specificatio
 
 GCLACS contains the ecore metamodel manageant the graphic aspects that are relatives on GCLACS environnement. It is completed by a set of interconnected gmf models(gmfgraph, gmfgen, gmfmap et gmftool). The dashboard presented below depicts the relations between models in order to constitute GCLACS environment.
 
-[http://clacs.googlecode.com/files/dashboard.png]
+![](https://cloud.githubusercontent.com/assets/11457726/6688334/cef2c3e2-ccb2-11e4-8c10-91ab4ca5e55a.png)
 
 
 **Code generation based on models**
@@ -70,11 +71,11 @@ gmfgen model centralizes the modifications of all models. It must to update it o
 
 Exemple :
 
-	/**
-	 * @generated NOT
-	 */
-	protected NodeFigure createNodePlate() {
-		DefaultSizeNodeFigure result = new DefaultSizeNodeFigure(getMapMode()
-				.DPtoLP(40), getMapMode().DPtoLP(40));
-		return result;
-	}
+	`/**`
+	 `* @generated NOT`
+	 `*/`
+	`protected NodeFigure createNodePlate() {`
+		`DefaultSizeNodeFigure result = new DefaultSizeNodeFigure(getMapMode()`
+				`.DPtoLP(40), getMapMode().DPtoLP(40));`
+		`return result;`
+	`}`
