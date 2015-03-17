@@ -105,21 +105,21 @@ Will generate the template of SCL code of components architecture described by t
 
 Example of a generated SCL document :
 
-(SclBuilder new: #GlobalComp
-	category: 'GlobalComp_category')
-	requiredPorts:{};
-	providedPorts:{}.
+`(SclBuilder new: #GlobalComp`
+	`category: 'GlobalComp_category')`
+	`requiredPorts:{};`
+	`providedPorts:{}.`
 
-GlobalComp compile: '
-init
-	|instCst instCst2 instComp |
-	instCst := Cst new.
-	instCst2 := Cst2 new.
-	instComp := Comp new.
+`GlobalComp compile: '`
+`init`
+	`|instCst instCst2 instComp |`
+	`instCst := Cst new.`
+	`instCst2 := Cst2 new.`
+	`instComp := Comp new.`
 
-	(instCst port: #PPCst) bindTo: (instCst2 port: #RPCst2).
-	(instCst2 port: #PPCst2) bindTo: (instComp port: #RPComp).
-	(instComp port: #PPComp) bindTo: PPGComp.
+	`(instCst port: #PPCst) bindTo: (instCst2 port: #RPCst2).`
+	`(instCst2 port: #PPCst2) bindTo: (instComp port: #RPComp).`
+	`(instComp port: #PPComp) bindTo: PPGComp.`
 
 ###Load in Squeak
 
