@@ -69,7 +69,7 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
 
 ###Recovery of the project from GITHUB
 
- * With command line: git clone .....................
+ * With command line: git clone https://github.com/saharkallel/clacs
 
 ###Resolving missing dependencies
 
