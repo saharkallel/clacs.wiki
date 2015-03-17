@@ -1,13 +1,5 @@
 ###Overivew of CLACS Eclipse plugin download and installation
 
-##Downloads
-
- * Plugins sources codes (SVN repository)
-
- * Two .jar containing the dependencies (See URL link below)
-
- * Squeak and SoftConstraint plugin
-
 ##Installation
 
 To test and to complete
