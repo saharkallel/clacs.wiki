@@ -1,6 +1,5 @@
 ###Overivew of CLACS Eclipse plugin download and installation
 
-
 ##Downloads
 
  * Plugins sources codes (SVN repository)
@@ -29,7 +28,7 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
 
 **Without Galileo Eclipse Modeling Tools**
 
- * Download and extract the dependencies [http://clacs.googlecode.com/files/D%C3%A9pendances1.tar.gz  Part 1] [http://clacs.googlecode.com/files/D%C3%A9pendances2.tar.gz  Part 2]
+ * Download and extract the dependencies: Part 1 and Part 2 in the folder For-installation
 
  * Install in Eclipse the plugins presented below in the following order:
 (copy the .jar in plugin folder of Eclipse)
@@ -48,14 +47,14 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
 ###Squeak
 
  * Download and extract Squeak archive
-[http://clacs.googlecode.com/files/Squeak.zip Archive Squeak]
+It is in the folder For-installation (Squeak.zip)
 
  * For windows, put Squeak folder in the same folder as Eclipse launcher. 
  * For Linux and Mac, Versions to install are presented in the Squeak folder. 
 
 ###Softconstraint : Constraints plugin
 
- * Download SoftConstraint plugin [http://clacs.googlecode.com/files/SoftConstraint.jar Plugin SoftConstraint]
+ * Download SoftConstraint plugin It is in the folder For-installation (SoftConstraint.jar)
 
  * Copy SoftConstraint.jar in project repertory (Bu default with Galileo : same level as eclipse launcher).
 
@@ -70,6 +69,7 @@ Install Eclipse 3.5 Galileo version Eclipse Modeling Tools can avoid most plugin
 ###Recovery of the project from GITHUB
 
  * With command line: git clone https://github.com/saharkallel/clacs.git
+or Downloadzip from the interface of git
 
 ###Resolving missing dependencies
 
